@@ -21,7 +21,7 @@ Para calcular el PEPS, UEPS y VP a partir de un inventario, se necesita la intro
 TP6 va a preguntar un máximo de 3 veces esto, y al final de guardar esos datos preguntará cuantos productos se vendieron hoy. Si tenés, por ejemplo, dos días de inventario en vez de tres, introducí 0 en vez de el inventario / CU.
 Ejemplo:
 
-|	(1/7) Introduci la existencia de el dia 1:
+>>>	(1/7) Introduci la existencia de el dia 1:
 |	200
 |
 |	(2/7) Introduci cuanto te salio el producto el dia 1:
