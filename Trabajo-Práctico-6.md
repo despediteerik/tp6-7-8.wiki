@@ -73,7 +73,7 @@ Ejemplo (universo paralelo PEPS, dia siguiente):
 
 >	(1/7) Introduci la existencia de el dia 1:
 >
->	65                                                  (INVENTARIO DEL DIA ANTEROR)
+>	65 (INVENTARIO DEL DIA ANTEROR)
 >
 >	(2/7) Introduci cuanto te salio el producto el dia 1:
 >
@@ -81,7 +81,7 @@ Ejemplo (universo paralelo PEPS, dia siguiente):
 >
 >	(3/7) Introduci la existencia de el dia 2:
 >
->	180                                                 (INVENTARIO DEL DIA ANTEROR)
+>	180 (INVENTARIO DEL DIA ANTEROR)
 >
 >	(4/7) Introduci cuanto te salio el producto el dia 2:
 >
@@ -89,7 +89,7 @@ Ejemplo (universo paralelo PEPS, dia siguiente):
 >
 >	(5/7) Introduci la existencia de el dia 3:
 >
->	24                                                  (NUEVO INVENTARIO DE HOY)
+>	24 (NUEVO INVENTARIO DE HOY)
 >
 >	(6/7) Introduci cuanto te salio el producto el dia 3:
 >
@@ -104,7 +104,7 @@ Ejemplo (universo paralelo UEPS, dia siguiente):
 
 >	(1/7) Introduci la existencia de el dia 1:
 >
->	200                                                 (INVENTARIO DEL DIA ANTEROR)
+>	200 (INVENTARIO DEL DIA ANTEROR)
 >
 >	(2/7) Introduci cuanto te salio el producto el dia 1:
 >
@@ -112,7 +112,7 @@ Ejemplo (universo paralelo UEPS, dia siguiente):
 >
 >	(3/7) Introduci la existencia de el dia 2:
 >
->	45                                                  (INVENTARIO DEL DIA ANTEROR)
+>	45 (INVENTARIO DEL DIA ANTEROR)
 >
 >	(4/7) Introduci cuanto te salio el producto el dia 2:
 >
@@ -120,7 +120,7 @@ Ejemplo (universo paralelo UEPS, dia siguiente):
 >
 >	(5/7) Introduci la existencia de el dia 3:
 >
->	24                                                  (NUEVO INVENTARIO DE HOY)
+>	24 (NUEVO INVENTARIO DE HOY)
 >
 >	(6/7) Introduci cuanto te salio el producto el dia 3:
 >
