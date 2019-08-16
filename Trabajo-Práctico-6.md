@@ -130,4 +130,4 @@ Ejemplo (universo paralelo UEPS, dia siguiente):
 >
 >	215
 
-_****** Este programa y archivo Excel fueron desarrollados por Erik Bianco Vera (7mo2da, EEST n4) ******_
+_Este programa y archivo Excel fueron desarrollados por Erik Bianco Vera (7mo2da, EEST n4)_
