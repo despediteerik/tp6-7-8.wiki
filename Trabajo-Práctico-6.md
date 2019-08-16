@@ -22,18 +22,23 @@ TP6 va a preguntar un máximo de 3 veces esto, y al final de guardar esos datos 
 Ejemplo:
 
 >	(1/7) Introduci la existencia de el dia 1:
+>
 >	200
 >
 >	(2/7) Introduci cuanto te salio el producto el dia 1:
+>
 >	15
 >
 >	(3/7) Introduci la existencia de el dia 2:
+>
 >	180
 >
 >	(4/7) Introduci cuanto te salio el producto el dia 2:
+>
 >	17
 >
 >	(5/7) Introduci la existencia de el dia 3:
+>
 >	0
 >
 >	(6/7) Introduci cuanto te salio el producto el dia 3:
