@@ -103,24 +103,31 @@ Esto también tiene que volver a ser ejecutado para UEPS y VP.
 Ejemplo (universo paralelo UEPS, dia siguiente):
 
 >	(1/7) Introduci la existencia de el dia 1:
+>
 >	200                                                 (INVENTARIO DEL DIA ANTEROR)
 >
 >	(2/7) Introduci cuanto te salio el producto el dia 1:
+>
 >	15
 >
 >	(3/7) Introduci la existencia de el dia 2:
+>
 >	45                                                  (INVENTARIO DEL DIA ANTEROR)
 >
 >	(4/7) Introduci cuanto te salio el producto el dia 2:
+>
 >	17
 >
 >	(5/7) Introduci la existencia de el dia 3:
+>
 >	24                                                  (NUEVO INVENTARIO DE HOY)
 >
 >	(6/7) Introduci cuanto te salio el producto el dia 3:
+>
 >	19
 >
 >	(7/7) Introduci cuantos productos salieron hoy:
+>
 >	215
 
 ****** Este programa y archivo Excel fueron desarrollados por Erik Bianco Vera (7mo2da, EEST n4) ******
